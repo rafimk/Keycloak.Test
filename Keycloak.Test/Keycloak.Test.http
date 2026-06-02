@@ -1,0 +1,6 @@
+@Keycloak.Test_HostAddress = http://localhost:5264
+
+GET {{Keycloak.Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
